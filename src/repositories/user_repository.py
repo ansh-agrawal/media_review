@@ -14,7 +14,6 @@ def create_user(name, email, password):
     conn.commit()
     user_id = cur.lastrowid
     conn.close()
-    print("user registered")
     return user_id
 
 
